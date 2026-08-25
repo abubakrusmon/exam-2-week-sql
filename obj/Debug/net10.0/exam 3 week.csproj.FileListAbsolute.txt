@@ -1,0 +1,19 @@
+C:\Users\Asus\Desktop\exam 3 week\bin\Debug\net10.0\exam 3 week.exe
+C:\Users\Asus\Desktop\exam 3 week\bin\Debug\net10.0\exam 3 week.deps.json
+C:\Users\Asus\Desktop\exam 3 week\bin\Debug\net10.0\exam 3 week.runtimeconfig.json
+C:\Users\Asus\Desktop\exam 3 week\bin\Debug\net10.0\exam 3 week.dll
+C:\Users\Asus\Desktop\exam 3 week\bin\Debug\net10.0\exam 3 week.pdb
+C:\Users\Asus\Desktop\exam 3 week\bin\Debug\net10.0\Microsoft.Extensions.DependencyInjection.Abstractions.dll
+C:\Users\Asus\Desktop\exam 3 week\bin\Debug\net10.0\Microsoft.Extensions.Logging.Abstractions.dll
+C:\Users\Asus\Desktop\exam 3 week\bin\Debug\net10.0\Npgsql.dll
+C:\Users\Asus\Desktop\exam 3 week\obj\Debug\net10.0\exam 3 week.csproj.AssemblyReference.cache
+C:\Users\Asus\Desktop\exam 3 week\obj\Debug\net10.0\exam 3 week.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Asus\Desktop\exam 3 week\obj\Debug\net10.0\exam 3 week.AssemblyInfoInputs.cache
+C:\Users\Asus\Desktop\exam 3 week\obj\Debug\net10.0\exam 3 week.AssemblyInfo.cs
+C:\Users\Asus\Desktop\exam 3 week\obj\Debug\net10.0\exam 3 week.csproj.CoreCompileInputs.cache
+C:\Users\Asus\Desktop\exam 3 week\obj\Debug\net10.0\exam 3 w.B7FFA6F4.Up2Date
+C:\Users\Asus\Desktop\exam 3 week\obj\Debug\net10.0\exam 3 week.dll
+C:\Users\Asus\Desktop\exam 3 week\obj\Debug\net10.0\refint\exam 3 week.dll
+C:\Users\Asus\Desktop\exam 3 week\obj\Debug\net10.0\exam 3 week.pdb
+C:\Users\Asus\Desktop\exam 3 week\obj\Debug\net10.0\exam 3 week.genruntimeconfig.cache
+C:\Users\Asus\Desktop\exam 3 week\obj\Debug\net10.0\ref\exam 3 week.dll
